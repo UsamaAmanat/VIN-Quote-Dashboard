@@ -39,7 +39,7 @@ queriesvw.php   → Query view script for displaying data
 ## 🛠️ Setup Instructions
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/Vin-Quote-Generator-Dashboard.git
+   git clone https://github.com/UsamaAmanat/VIN-Quote-Dashboard
    ```
 2. **Import the database**:
    - Open `phpMyAdmin`
